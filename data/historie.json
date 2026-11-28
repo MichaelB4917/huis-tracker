@@ -1777,11 +1777,16 @@
   "adres": "Peursumstraat 50",
   "corporatie": "Eigen Haard",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-11-28",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 290000
+   },
+   {
+    "d": "2026-11-28",
+    "status": "offline",
     "prijs": 290000
    }
   ]
