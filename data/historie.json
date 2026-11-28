@@ -2762,5 +2762,18 @@
     "prijs": 275000
    }
   ]
+ },
+ "sg-loenermark-99-amsterdam": {
+  "adres": "Loenermark 99",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-11-28",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-11-28",
+    "status": "beschikbaar",
+    "prijs": 375000
+   }
+  ]
  }
 }
