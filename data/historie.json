@@ -2591,6 +2591,11 @@
     "d": "2026-11-16",
     "status": "beschikbaar",
     "prijs": 400000
+   },
+   {
+    "d": "2026-11-30",
+    "status": "verkocht o.v.b.",
+    "prijs": 400000
    }
   ]
  },
@@ -2773,6 +2778,19 @@
     "d": "2026-11-28",
     "status": "beschikbaar",
     "prijs": 375000
+   }
+  ]
+ },
+ "heemstedestraat-9-2": {
+  "adres": "Heemstedestraat 9-2",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-11-30",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-11-30",
+    "status": "beschikbaar",
+    "prijs": 400000
    }
   ]
  }
