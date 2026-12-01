@@ -1211,12 +1211,26 @@ const voorJouCorp = (corp) => {
   return 'mogelijk';
 };
 const voorJou = (w) => voorJouCorp(w.corporatie) || w.voorJou || 'onbekend';
+// Hoe lang nog voorrang: datum uit de advertentie, anders geschat uit de vaste termijn van de corporatie
+const VRTERMIJN = {'Lieven de Key': (w) => isHuis(w) ? [28, 'eerste 4 weken (eengezinswoning)'] : [14, 'eerste 2 weken'], Rochdale: () => [14, 'eerste 10 werkdagen']};
+const plusDagen = (d, n) => { const x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() + n); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
+const dagenTot = (d) => Math.round((new Date(d + 'T12:00:00') - new Date(today + 'T12:00:00')) / 864e5);
+const voorrangTot = (w) => {
+  if (w.deadline) return {d: w.deadline, schat: false, uitleg: 'datum uit de advertentie'};
+  const f = VRTERMIJN[w.corporatie], start = w.onlineSinds || (!w.basis && w.eerstGezien);
+  if (f && !start && w.basis) { const [n, t] = f(w); return {d: plusDagen(EERSTE, n), schat: true, uitleg: `uiterlijk: ${w.corporatie} geeft voorrang in de ${t} na aanbieding, en deze woning stond al online vóór ${nlShort(EERSTE)}`}; }
+  if (f && start) { const [n, t] = f(w); return {d: plusDagen(start.slice(0, 10), n), schat: true, uitleg: `schatting: ${w.corporatie} geeft voorrang in de ${t} na aanbieding, gerekend vanaf ${nlShort(start.slice(0, 10))} (eerst gezien)`}; }
+  return null;
+};
 const voorrang = (w) => {
   if (voorJou(w) === 'nee') return {cls: 't-neutral', text: 'niet voor jou', active: false};
-  if (w.deadline && w.deadline >= today) return {cls: 't-ok', text: 'tot ' + nlShort(w.deadline), active: true};
-  if (w.deadline) return {cls: 't-bad', text: 'verlopen', active: false};
-  if (w.voorrangLabel === 'ja') return {cls: 't-ok', text: 'ja', active: true};
-  return {cls: 't-warn', text: 'checken', active: false};
+  const vt = voorrangTot(w);
+  if (vt) { const n = dagenTot(vt.d), tip = 'tot ' + nlDate(vt.d) + ' · ' + vt.uitleg;
+    if (n >= 0) return {cls: n <= 3 ? 't-warn' : 't-ok', text: (vt.schat ? '± ' : '') + (n === 0 ? 'laatste dag' : `nog ${n} dag${n === 1 ? '' : 'en'}`), tip, dl: true, active: true};
+    return {cls: 't-bad', text: vt.schat ? 'waarschijnlijk verlopen' : 'verlopen', tip, active: false}; }
+  const per = (R.find((r) => r.corporatie === w.corporatie) || {}).periode;
+  if (w.voorrangLabel === 'ja') return {cls: 't-ok', text: 'ja', tip: 'Termijn onbekend' + (per ? ': ' + per : ''), active: true};
+  return {cls: 't-warn', text: 'checken', tip: per || '', active: false};
 };
 const statusTone = (s) => s === 'beschikbaar' ? 't-ok' : s === 'onder bod' ? 't-warn' : 't-neutral';
 
@@ -1292,7 +1306,7 @@ const visible = () => {
     if (f.verbergAfgevallen && /afgewezen|niet voor ons/.test(vs)) return false;
     return true;
   });
-  const later = (w) => (w.deadline && w.deadline >= today ? w.deadline : '9999');
+  const later = (w) => { const vt = voorrangTot(w); return vt && vt.d >= today ? vt.d : '9999'; };
   const by = {nieuw: (a, b) => (isNew(b) - isNew(a)) || (b.eerstGezien || '').localeCompare(a.eerstGezien || '') || a.prijs - b.prijs,
     'prijs-asc': (a, b) => a.prijs - b.prijs, 'prijs-desc': (a, b) => b.prijs - a.prijs, 'ppm-asc': (a, b) => a.prijs / a.m2 - b.prijs / b.m2,
     'm2-desc': (a, b) => b.m2 - a.m2, 'deadline-asc': (a, b) => later(a).localeCompare(later(b))}[f.sort || 'nieuw'];
@@ -1444,7 +1458,7 @@ const render = () => {
     const cA = cell('adres', st, a); const sb = el('div', 'sub'); if (isNew(w)) sb.append(badge('t-new', 'Nieuw'), ' '); sb.append([w.postcode, w.type, 'online ' + onlineSinds(w)].filter(Boolean).join(' · ')); cA.append(sb);
     const cS = cell('stadsdeel', w.stadsdeel || '—'); if (w.wijk) cS.append(el('div', 'sub', w.wijk));
     const d = el('span', 'cd'); d.style.background = corpColor(w.corporatie); const cC = cell('corporatie', d, w.corporatie); cC.classList.add('nowrap');
-    const v = voorrang(w); const cV = cell('voorrang', badge(v.cls, v.text));
+    const v = voorrang(w); const vb = badge(v.cls, v.text); if (v.tip) vb.title = v.tip; const cV = cell('voorrang', vb);
     const cSp = cell('voorrangSpec', w.voorrangSpec || ''); cSp.classList.add('spec');
     const cE = cell('erfpacht', w.erfpacht || ''); cE.classList.add('spec');
     const m = el('a', null, 'maps'); m.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(w.adres + ', ' + (w.plaats || 'Amsterdam')); m.target = '_blank';
@@ -1477,7 +1491,7 @@ const render = () => {
     const v = voorrang(w);
     const bad = el('div', 'r-badges'); const vgs = (VG[w.id] || {}).status; if (vgs) bad.append(badge(vgTone(vgs), vgs));
     if (heeftBudget() && !pastBudget(w)) bad.append(badge('t-neutral', 'boven budget'));
-    bad.append(badge(v.cls, v.text === 'ja' ? 'voorrang' : v.text === 'checken' ? 'voorrang checken' : v.text.startsWith('tot') ? 'voorrang ' + v.text : v.text), badge(statusTone(w.status), w.status));
+    const vb = badge(v.cls, v.text === 'ja' ? 'voorrang' : v.text === 'checken' ? 'voorrang checken' : v.dl ? 'voorrang ' + v.text : v.text); if (v.tip) vb.title = v.tip; bad.append(vb, badge(statusTone(w.status), w.status));
     const ppm = el('div', 'r-ppm', eur.format(Math.round(w.prijs / w.m2)) + ' per m²'); const bn = buurtNode(w); if (bn) ppm.append(' · ', bn);
     const ml = el('div', 'r-ppm', '≈ ' + eur.format(maandlast(w)) + ' p/m · online ' + onlineSinds(w)); ml.title = 'Bruto hypotheek' + (vve(w) ? ' + VvE' : '') + ' bij ' + fin.rente + '% en ' + fin.jaren + ' jaar. Aanpassen in de details.';
     side.append(el('div', 'r-prijs', eur.format(w.prijs)), ppm, ml, bad);
@@ -1583,7 +1597,7 @@ const openDetail = (w) => {
   { const box = el('div');
     const p = el('p', 'dline'); const vj = voorJou(w); p.append(el('b', null, vj === 'ja' ? 'Jij kunt voorrang krijgen.' : vj === 'mogelijk' ? 'Je kunt mogelijk voorrang krijgen.' : vj === 'nee' ? 'Je hebt hier geen voorrang.' : 'Stel bij “Ik huur bij” je corporatie in.'), ' ', w.voorrangSpec || '');
     box.append(p);
-    if (w.deadline) { const n = Math.round((new Date(w.deadline + 'T12:00:00') - new Date(today + 'T12:00:00')) / 864e5); const dl = el('p', 'dline'); dl.append('Deadline voorrang: ', el('b', null, nlDate(w.deadline)), n >= 0 ? ` (nog ${n} dag${n === 1 ? '' : 'en'})` : ' (verlopen)', ii('deadline')); box.append(dl); }
+    { const vt = voorrangTot(w); if (vt) { const n = dagenTot(vt.d); const dl = el('p', 'dline'); dl.append('Voorrang tot: ', el('b', null, (vt.schat ? '± ' : '') + nlDate(vt.d)), n >= 0 ? ` (nog ${n} dag${n === 1 ? '' : 'en'})` : vt.schat ? ' (waarschijnlijk verlopen)' : ' (verlopen)', ii('deadline')); if (vt.schat) dl.append(el('div', 'note', vt.uitleg[0].toUpperCase() + vt.uitleg.slice(1) + '. Check de advertentie.')); box.append(dl); } }
     const kr = R.find((r) => r.corporatie === w.corporatie);
     if (kr && kr.zelfbewoning) { const kv2 = el('div', 'kv'); kv2.append(...[kvI('Zelfbewoning', kr.zelfbewoning, 'zelfbewoning'), kvI('Anti-speculatie', kr.antispeculatie, 'antispeculatie'), kvI('Boete', kr.boete)].filter(Boolean)); box.append(kv2); }
     const ok = el('p', 'note'); ok.append(prijs <= 637000 ? 'Opkoopbescherming: bij deze prijs valt de woning waarschijnlijk onder de WOZ-grens van € 637.000, dus de eerste 4 jaar niet verhuren.' : 'Opkoopbescherming geldt alleen bij een WOZ-waarde t/m € 637.000 (2026).', ii('opkoop'), ' ');
@@ -1975,8 +1989,8 @@ const renderLijst = (rows) => {
   Object.entries(per).forEach(([k, v]) => { const c = el('span'); c.append(el('b', null, String(v)), ' ' + k); chips.append(c); });
   const komend = rows.filter((w) => (VG[w.id] || {}).bezichtiging >= today).sort((a, b) => VG[a.id].bezichtiging.localeCompare(VG[b.id].bezichtiging))[0];
   if (komend) { const c = el('span'); c.append('Bezichtiging: ', el('b', null, nlDate(VG[komend.id].bezichtiging)), ' · ' + komend.adres); chips.append(c); }
-  const dl = rows.filter((w) => w.deadline && w.deadline >= today && w.status === 'beschikbaar').sort((a, b) => a.deadline.localeCompare(b.deadline))[0];
-  if (dl) { const c = el('span'); c.append('Deadline: ', el('b', null, nlDate(dl.deadline)), ' · ' + dl.adres); chips.append(c); }
+  const dl = rows.filter((w) => voorrang(w).dl && w.status === 'beschikbaar').sort((a, b) => voorrangTot(a).d.localeCompare(voorrangTot(b).d))[0];
+  if (dl) { const c = el('span'); c.append('Voorrang loopt af: ', el('b', null, (voorrangTot(dl).schat ? '± ' : '') + nlDate(voorrangTot(dl).d)), ' · ' + dl.adres); chips.append(c); }
   const tabs = el('div', 'mkseg lsub'); LSUBS.forEach(([k, t]) => { const b = el('button', null, t + (k === 'vergelijk' || k === 'overzicht' ? ` (${rows.length})` : '')); b.setAttribute('aria-pressed', String(LSUB === k)); b.onclick = () => setLsub(k); tabs.append(b); });
   const body = el('div', 'lbody');
   if (!rows.length && ['overzicht', 'vergelijk'].includes(LSUB)) body.append(el('p', 'note', 'Nog geen favorieten. Klik op ☆ bij een woning om hem hier te zetten. Status, bezichtiging en bod houden jullie hier samen bij.'));
@@ -1990,7 +2004,7 @@ const renderLijst = (rows) => {
 // Overzicht: wat jullie bijhouden + of het haalbaar is
 const lijstTabel = (rows) => {
   const tbl = el('table'); tbl.id = 'lijstTbl';
-  const th = el('tr'); [['', ''], ['Woning', ''], ['Prijs', 'num'], [heeftBudget() ? 'Eigen geld nodig' : 'Totaal incl. kosten', 'num', 'eigenGeld'], ['Lening', 'num', 'ltv106'], ['Waardesprong', 'num', 'waardesprong'], ['Maandlast', 'num', 'woonlasten'], ['Status', ''], ['Bezichtiging', ''], ['Ons bod', ''], ['Deadline', '']].forEach(([t, c, i]) => { const e = el('th', c || null, t); if (i && INFO[i]) e.append(ii(i)); th.append(e); });
+  const th = el('tr'); [['', ''], ['Woning', ''], ['Voorrang', '', 'deadline'], ['Prijs', 'num'], [heeftBudget() ? 'Eigen geld nodig' : 'Totaal incl. kosten', 'num', 'eigenGeld'], ['Lening', 'num', 'ltv106'], ['Waardesprong', 'num', 'waardesprong'], ['Maandlast', 'num', 'woonlasten'], ['Status', ''], ['Bezichtiging', ''], ['Ons bod', '']].forEach(([t, c, i]) => { const e = el('th', c || null, t); if (i && INFO[i]) e.append(ii(i)); th.append(e); });
   const thead = el('thead'); thead.append(th); const tb = el('tbody');
   rows.forEach((w) => {
     const vg = VG[w.id] || {};
@@ -2013,8 +2027,8 @@ const lijstTabel = (rows) => {
     const c4 = el('td'); c4.append(sel2);
     const bz = el('input'); bz.type = 'date'; bz.value = vg.bezichtiging || ''; bz.onchange = () => set('bezichtiging', bz.value); const c5 = el('td'); c5.append(bz);
     const bod = el('input'); bod.type = 'number'; bod.step = 1000; bod.placeholder = '€'; bod.value = vg.bod ?? ''; bod.onchange = () => set('bod', bod.value === '' ? '' : +bod.value); const c6 = el('td'); c6.append(bod);
-    const c7 = el('td', 'nowrap', w.deadline ? nlDate(w.deadline) : '—');
-    tr.append(c0, c1, c2, c3, cL, cS, c3b, c4, c5, c6, c7); tb.append(tr);
+    const v7 = voorrang(w), c7 = el('td', 'nowrap'); c7.append(badge(v7.cls, v7.dl ? v7.text : v7.text === 'ja' ? 'ja, termijn onbekend' : v7.text)); if (v7.tip) c7.title = v7.tip;
+    tr.append(c0, c1, c7, c2, c3, cL, cS, c3b, c4, c5, c6); tb.append(tr);
     if (sa && LV.open.has(w.id)) { const ur = el('tr', 'slimuitrow'); const td = el('td'); td.colSpan = 11; td.append(slimUitleg(sa)); ur.append(td); tb.append(ur); }
   });
   if (!MREF || !BUURTWOZ) loadMref().then(() => render());
@@ -2137,10 +2151,10 @@ const renderMeldingen = (H) => {
   $('#mupd').textContent = upd ? 'Laatste update ' + fmtMoment(upd) + ' · elke ochtend rond 07:30' : '';
   // binnenkort aflopende voorrang
   const vandaag = localDate(new Date().toISOString()), over3 = localDate(new Date(Date.now() + 3 * 864e5).toISOString());
-  const dl = W.filter((w) => w.status === 'beschikbaar' && w.deadline && w.deadline >= vandaag && w.deadline <= over3 && voorJou(w) !== 'nee' && !mPrefs.uit.includes(w.corporatie)).sort((a, b) => a.deadline.localeCompare(b.deadline));
+  const dl = W.filter((w) => { const vt = voorrangTot(w); return w.status === 'beschikbaar' && vt && vt.d >= vandaag && vt.d <= over3 && voorJou(w) !== 'nee' && !mPrefs.uit.includes(w.corporatie); }).sort((a, b) => voorrangTot(a).d.localeCompare(voorrangTot(b).d));
   if (dl.length) { const box = el('div', 'mwarn'); const bt = el('b'); bt.innerHTML = "<svg class='ico-i' viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='13' r='8' fill='none' stroke='currentColor' stroke-width='1.8'/><path d='M12 9v4l2.5 2M9 2.5h6' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/></svg> Voorrang verloopt binnenkort"; box.append(bt); const ul = el('ul');
     dl.forEach((w) => { const li = el('li'); const a = el('a', null, w.adres); a.href = '#'; a.onclick = (x) => { x.preventDefault(); openDetail(w); };
-      li.append(badge('t-warn', 'tot ' + nlShort(w.deadline)), a, el('span', null, (w.wijk || w.buurt || w.stadsdeel ? (w.wijk || w.buurt || w.stadsdeel) + ' · ' : '') + eur.format(w.prijs)), el('span', 'meta', w.corporatie)); ul.append(li); });
+      li.append(badge('t-warn', 'tot ' + (voorrangTot(w).schat ? '± ' : '') + nlShort(voorrangTot(w).d)), a, el('span', null, (w.wijk || w.buurt || w.stadsdeel ? (w.wijk || w.buurt || w.stadsdeel) + ' · ' : '') + eur.format(w.prijs)), el('span', 'meta', w.corporatie)); ul.append(li); });
     box.append(ul); $('#mdeadline').replaceChildren(box); } else $('#mdeadline').replaceChildren();
   // feed per dag, laatste 30 dagen
   const van = localDate(new Date(Date.now() - 30 * 864e5).toISOString());
@@ -2233,7 +2247,7 @@ $('#profsave').onclick = () => { const c = $('#profopts input:checked'); if (!c)
 const INFO = {
   voorrang: ['Voorrang', 'Bij sommige corporaties mogen (sociale) huurders eerder reageren dan anderen, tot een deadline. Wat het betekent: minder concurrentie, en je koopt meestal gewoon voor de vraagprijs, zonder overbieden. Wie voorrang krijgt verschilt per corporatie, zie Voorrangsregels.'],
   voorJou: ['Voor jou', 'Of jij op deze woning voorrang kunt krijgen, berekend uit de corporatie waar je huurt (instelbaar via “Ik huur bij”) en de regels van de verkopende corporatie. “Mogelijk” = hangt af van de advertentie of wordt pas bij de bezichtiging duidelijk.'],
-  deadline: ['Deadline voorrang', 'Tot deze datum gaan voorranghuurders voor. Reageer en bezichtig daarvoor. Na de deadline mag iedereen bieden en verdwijnt je voordeel.'],
+  deadline: ['Hoe lang nog voorrang', 'Tot deze datum gaan voorranghuurders voor; daarna mag iedereen bieden en verdwijnt je voordeel. Verschilt per corporatie: Alliantie, Eigen Haard en Stadgenoot zetten een datum in de advertentie (exact). Lieven de Key geeft de eerste 2 weken (eengezinswoning 4 weken) en Rochdale de eerste 10 werkdagen na aanbieding: dat schat de site vanaf de dag dat de woning voor het eerst gezien werd (± ervoor). Ymere en woningen zonder datum: termijn onbekend, vraag de makelaar.'],
   status: ['Status', '“Onder bod”: de corporatie onderhandelt met een koper; valt die af, dan komt de woning terug. “Verkocht o.v.b.”: er is een koper, maar de koop is nog niet definitief (bijv. financiering). Daarna verdwijnt de woning.'],
   ppm2: ['Prijs per m²', 'Vraagprijs gedeeld door het woonoppervlak. Zo vergelijk je woningen van verschillende grootte. Let op: kleine woningen hebben bijna altijd een hogere prijs per m² dan grote.'],
   mediaan: ['Mediaan', 'De middelste waarde: de helft zit eronder, de helft erboven. Minder gevoelig voor een paar uitschieters dan het gemiddelde.'],
