@@ -91,11 +91,16 @@
   "adres": "Bart Poesiatstraat 128",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-01",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 350000
+   },
+   {
+    "d": "2026-12-01",
+    "status": "offline",
     "prijs": 350000
    }
   ]
