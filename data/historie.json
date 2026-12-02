@@ -993,6 +993,11 @@
     "d": "2026-11-14",
     "status": "onder bod",
     "prijs": 440000
+   },
+   {
+    "d": "2026-12-02",
+    "status": "verkocht o.v.b.",
+    "prijs": 440000
    }
   ]
  },
@@ -2398,11 +2403,16 @@
   "adres": "Spaarndammerstraat 10 E",
   "corporatie": "Ymere",
   "eerstGezien": "2026-11-11",
-  "offline": "",
+  "offline": "2026-12-02",
   "log": [
    {
     "d": "2026-11-11",
     "status": "beschikbaar",
+    "prijs": 450000
+   },
+   {
+    "d": "2026-12-02",
+    "status": "offline",
     "prijs": 450000
    }
   ]
@@ -2824,6 +2834,71 @@
     "d": "2026-12-01",
     "status": "beschikbaar",
     "prijs": 400000
+   }
+  ]
+ },
+ "buiksloterweg-245": {
+  "adres": "Buiksloterweg 245",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-02",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-02",
+    "status": "beschikbaar",
+    "prijs": 350000
+   }
+  ]
+ },
+ "daniël-stalpertstraat-33-a": {
+  "adres": "Daniël Stalpertstraat 33 A",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-02",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-02",
+    "status": "beschikbaar",
+    "prijs": 420000
+   }
+  ]
+ },
+ "lavaspad-5": {
+  "adres": "Lavaspad 5",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-02",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-02",
+    "status": "beschikbaar",
+    "prijs": 365000
+   }
+  ]
+ },
+ "soendastraat-107": {
+  "adres": "Soendastraat 107",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-02",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-02",
+    "status": "beschikbaar",
+    "prijs": 575000
+   }
+  ]
+ },
+ "sg-muntendamstraat-80-amsterdam": {
+  "adres": "Muntendamstraat 80",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-02",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-02",
+    "status": "beschikbaar",
+    "prijs": 425000
    }
   ]
  }
