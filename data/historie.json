@@ -2911,5 +2911,18 @@
     "prijs": 425000
    }
   ]
+ },
+ "eh-74265-amsterdam-zuidoost-renkumhof-54": {
+  "adres": "Renkumhof 54",
+  "corporatie": "Eigen Haard",
+  "eerstGezien": "2026-12-03",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-03",
+    "status": "beschikbaar",
+    "prijs": 320000
+   }
+  ]
  }
 }
