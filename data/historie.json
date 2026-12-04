@@ -509,11 +509,16 @@
   "adres": "Mr. P.N. Arntzeniusweg 7-H",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-04",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 520000
+   },
+   {
+    "d": "2026-12-04",
+    "status": "offline",
     "prijs": 520000
    }
   ]
@@ -607,11 +612,16 @@
   "adres": "Soendastraat 65",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-04",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 650000
+   },
+   {
+    "d": "2026-12-04",
+    "status": "offline",
     "prijs": 650000
    }
   ]
@@ -1745,11 +1755,16 @@
   "adres": "Osdorper Ban 89",
   "corporatie": "Eigen Haard",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-04",
   "log": [
    {
     "d": "2026-11-09",
     "status": "beschikbaar",
+    "prijs": 327500
+   },
+   {
+    "d": "2026-12-04",
+    "status": "offline",
     "prijs": 327500
    }
   ]
@@ -1916,11 +1931,16 @@
   "adres": "Van Mourik Broekmanstraat 7-2",
   "corporatie": "Eigen Haard",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-04",
   "log": [
    {
     "d": "2026-11-09",
     "status": "beschikbaar",
+    "prijs": 375000
+   },
+   {
+    "d": "2026-12-04",
+    "status": "offline",
     "prijs": 375000
    }
   ]
