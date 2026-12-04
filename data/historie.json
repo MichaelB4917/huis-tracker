@@ -1108,6 +1108,11 @@
     "d": "2026-11-13",
     "status": "onder bod",
     "prijs": 525000
+   },
+   {
+    "d": "2026-12-04",
+    "status": "verkocht o.v.b.",
+    "prijs": 525000
    }
   ]
  },
@@ -2942,6 +2947,32 @@
     "d": "2026-12-03",
     "status": "beschikbaar",
     "prijs": 320000
+   }
+  ]
+ },
+ "borgerstraat-135-a": {
+  "adres": "Borgerstraat 135-A",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-04",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-04",
+    "status": "beschikbaar",
+    "prijs": 415000
+   }
+  ]
+ },
+ "sg-pieter-van-der-werfstraat-46-amsterdam": {
+  "adres": "Pieter van der Werfstraat 46",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-04",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-04",
+    "status": "beschikbaar",
+    "prijs": 400000
    }
   ]
  }
