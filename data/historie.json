@@ -2975,5 +2975,31 @@
     "prijs": 400000
    }
   ]
+ },
+ "eh-73854-amsterdam-nieuw-west-boutenburg-61": {
+  "adres": "Boutenburg 61",
+  "corporatie": "Eigen Haard",
+  "eerstGezien": "2026-12-05",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-05",
+    "status": "beschikbaar",
+    "prijs": 325000
+   }
+  ]
+ },
+ "dolingadreef-283-1102wt": {
+  "adres": "Dolingadreef 283",
+  "corporatie": "Lieven de Key",
+  "eerstGezien": "2026-12-05",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-05",
+    "status": "beschikbaar",
+    "prijs": 195000
+   }
+  ]
  }
 }
