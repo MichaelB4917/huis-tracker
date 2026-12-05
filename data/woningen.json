@@ -6897,10 +6897,10 @@
   "type": "Portiekwoning",
   "status": "beschikbaar",
   "voorrangLabel": "nee",
-  "bouwjaar": "",
-  "energielabel": "",
-  "servicekosten": "",
-  "erfpacht": "",
+  "bouwjaar": 2003,
+  "energielabel": "A",
+  "servicekosten": 228.97,
+  "erfpacht": "Canon afgekocht t/m 16-12-2051",
   "tuin": "nee",
   "gezienOp": "2026-12-05",
   "deadline": "",
@@ -6914,7 +6914,9 @@
   "funderingPc": "1067EP",
   "fundering": "Stedelijk gebied - 0-20 %",
   "funderingVoor1970": "0",
-  "funderingBodem": "Niet indeelbaar"
+  "funderingBodem": "Niet indeelbaar",
+  "labelBron": "advertentie",
+  "sgDetail": "2026-12-05"
  },
  {
   "id": "sg-postjeskade-8-2-amsterdam",
