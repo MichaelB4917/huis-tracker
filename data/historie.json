@@ -3001,5 +3001,18 @@
     "prijs": 195000
    }
   ]
+ },
+ "barbusselaan-5-1102ts": {
+  "adres": "Barbusselaan 5",
+  "corporatie": "Lieven de Key",
+  "eerstGezien": "2026-12-06",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-06",
+    "status": "beschikbaar",
+    "prijs": 270000
+   }
+  ]
  }
 }
