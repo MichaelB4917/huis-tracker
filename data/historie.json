@@ -2174,6 +2174,11 @@
     "d": "2026-12-07",
     "status": "weer online: verkocht o.v.b.",
     "prijs": 290000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "verkocht o.v.b.",
+    "prijs": 290000
    }
   ]
  },
