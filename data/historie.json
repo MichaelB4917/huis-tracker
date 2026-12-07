@@ -115,6 +115,11 @@
     "d": "2026-11-09",
     "status": "beschikbaar",
     "prijs": 320000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "verkocht o.v.b.",
+    "prijs": 320000
    }
   ]
  },
@@ -179,6 +184,11 @@
    {
     "d": "2026-11-09",
     "status": "beschikbaar",
+    "prijs": 325000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "verkocht o.v.b.",
     "prijs": 325000
    }
   ]
@@ -1986,6 +1996,11 @@
     "d": "2026-11-09",
     "status": "beschikbaar",
     "prijs": 375000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "onder bod",
+    "prijs": 375000
    }
   ]
  },
@@ -2118,6 +2133,11 @@
     "d": "2026-11-09",
     "status": "onder bod",
     "prijs": 350000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "verkocht o.v.b.",
+    "prijs": 350000
    }
   ]
  },
@@ -2138,7 +2158,7 @@
   "adres": "Kikkenstein 2326",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "2026-11-19",
+  "offline": "",
   "log": [
    {
     "d": "2026-11-09",
@@ -2148,6 +2168,11 @@
    {
     "d": "2026-11-19",
     "status": "offline",
+    "prijs": 290000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "weer online: verkocht o.v.b.",
     "prijs": 290000
    }
   ]
@@ -2255,6 +2280,11 @@
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
     "prijs": 375000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "beschikbaar",
+    "prijs": 375000
    }
   ]
  },
@@ -2288,11 +2318,16 @@
   "adres": "Wethouder Insingerstraat 87",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-07",
   "log": [
    {
     "d": "2026-11-09",
     "status": "beschikbaar",
+    "prijs": 395000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "offline",
     "prijs": 395000
    }
   ]
@@ -2350,6 +2385,11 @@
    {
     "d": "2026-11-10",
     "status": "beschikbaar",
+    "prijs": 350000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "onder bod",
     "prijs": 350000
    }
   ]
@@ -2417,6 +2457,11 @@
    {
     "d": "2026-11-11",
     "status": "beschikbaar",
+    "prijs": 275000
+   },
+   {
+    "d": "2026-12-07",
+    "status": "onder bod",
     "prijs": 275000
    }
   ]
@@ -3012,6 +3057,110 @@
     "d": "2026-12-06",
     "status": "beschikbaar",
     "prijs": 270000
+   }
+  ]
+ },
+ "noordzijde-337": {
+  "adres": "Noordzijde 337",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-07",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "status": "beschikbaar",
+    "prijs": 495000
+   }
+  ]
+ },
+ "rd-d8815ba0": {
+  "adres": "Baronstraat 12",
+  "corporatie": "Rochdale",
+  "eerstGezien": "2026-12-07",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "status": "beschikbaar",
+    "prijs": 425000
+   }
+  ]
+ },
+ "rd-63772598": {
+  "adres": "Beemsterstraat 350",
+  "corporatie": "Rochdale",
+  "eerstGezien": "2026-12-07",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "status": "beschikbaar",
+    "prijs": 375000
+   }
+  ]
+ },
+ "rd-3967a69a": {
+  "adres": "Beemsterstraat 424",
+  "corporatie": "Rochdale",
+  "eerstGezien": "2026-12-07",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "status": "beschikbaar",
+    "prijs": 365000
+   }
+  ]
+ },
+ "rd-1c260cb3": {
+  "adres": "Bentinckstraat 20-H",
+  "corporatie": "Rochdale",
+  "eerstGezien": "2026-12-07",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "status": "beschikbaar",
+    "prijs": 650000
+   }
+  ]
+ },
+ "rd-2cb07ebc": {
+  "adres": "Smederij 7",
+  "corporatie": "Rochdale",
+  "eerstGezien": "2026-12-07",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "status": "onder bod",
+    "prijs": 575000
+   }
+  ]
+ },
+ "rd-988a04f9": {
+  "adres": "Vianenstraat 122",
+  "corporatie": "Rochdale",
+  "eerstGezien": "2026-12-07",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "status": "beschikbaar",
+    "prijs": 310000
+   }
+  ]
+ },
+ "rd-11eef367": {
+  "adres": "Wethouder Insingerstraat 34",
+  "corporatie": "Rochdale",
+  "eerstGezien": "2026-12-07",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-07",
+    "status": "beschikbaar",
+    "prijs": 295000
    }
   ]
  }
