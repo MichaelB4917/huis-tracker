@@ -25,6 +25,13 @@ jobs:
         env:
           EP_ONLINE_KEY: ${{ secrets.EP_ONLINE_KEY }}
           AMS_API_KEY: ${{ secrets.AMS_API_KEY }}
+      - name: Supabase wakker houden (gratis project pauzeert na 7 dagen zonder verkeer)
+        continue-on-error: true
+        run: |
+          KEY=$(grep -o "SUPA_KEY = '[^']*'" index.html | cut -d"'" -f2)
+          curl -sS -o /dev/null -w "Supabase: HTTP %{http_code}\n" -X POST "https://ztqofbjfivatfkggevwu.supabase.co/rest/v1/rpc/lijst_get" \
+            -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+            -d '{"p_id":"00000000-0000-0000-0000-000000000000"}'
       - name: Commit als er iets veranderd is
         run: |
           git config user.name "huis-tracker bot"
