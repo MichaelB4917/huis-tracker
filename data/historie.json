@@ -3188,5 +3188,18 @@
     "prijs": 295000
    }
   ]
+ },
+ "sg-middenweg-554-amsterdam": {
+  "adres": "Middenweg 554",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-08",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-08",
+    "status": "beschikbaar",
+    "prijs": 375000
+   }
+  ]
  }
 }
