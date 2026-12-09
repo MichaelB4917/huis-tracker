@@ -3201,5 +3201,18 @@
     "prijs": 375000
    }
   ]
+ },
+ "sg-reigersbos-163-amsterdam": {
+  "adres": "Reigersbos 163",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-09",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-09",
+    "status": "beschikbaar",
+    "prijs": 315000
+   }
+  ]
  }
 }
