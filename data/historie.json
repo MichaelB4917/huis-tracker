@@ -720,7 +720,7 @@
   "adres": "Weteringschans 60-A",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-10",
   "log": [
    {
     "d": "2026-11-09",
@@ -730,6 +730,11 @@
    {
     "d": "2026-11-24",
     "status": "verkocht o.v.b.",
+    "prijs": 500000
+   },
+   {
+    "d": "2026-12-10",
+    "status": "offline",
     "prijs": 500000
    }
   ]
@@ -2848,6 +2853,11 @@
     "d": "2026-11-24",
     "status": "beschikbaar",
     "prijs": 500000
+   },
+   {
+    "d": "2026-12-10",
+    "status": "verkocht o.v.b.",
+    "prijs": 500000
    }
   ]
  },
@@ -3165,6 +3175,11 @@
     "d": "2026-12-07",
     "status": "onder bod",
     "prijs": 575000
+   },
+   {
+    "d": "2026-12-10",
+    "status": "verkocht o.v.b.",
+    "prijs": 575000
    }
   ]
  },
@@ -3217,6 +3232,45 @@
     "d": "2026-12-09",
     "status": "beschikbaar",
     "prijs": 315000
+   }
+  ]
+ },
+ "dantestraat-40": {
+  "adres": "Dantestraat 40",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-10",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-10",
+    "status": "beschikbaar",
+    "prijs": 295000
+   }
+  ]
+ },
+ "gaaspstraat-25-h": {
+  "adres": "Gaaspstraat 25-H",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-10",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-10",
+    "status": "beschikbaar",
+    "prijs": 525000
+   }
+  ]
+ },
+ "boeninlaan-63-1102th": {
+  "adres": "Boeninlaan 63",
+  "corporatie": "Lieven de Key",
+  "eerstGezien": "2026-12-10",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-10",
+    "status": "beschikbaar",
+    "prijs": 340000
    }
   ]
  }
