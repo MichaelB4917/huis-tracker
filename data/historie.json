@@ -21,11 +21,16 @@
   "adres": "Aalsmeerweg 70-H",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-11",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 395000
+   },
+   {
+    "d": "2026-12-11",
+    "status": "offline",
     "prijs": 395000
    }
   ]
@@ -1814,6 +1819,11 @@
     "d": "2026-11-09",
     "status": "beschikbaar",
     "prijs": 275000
+   },
+   {
+    "d": "2026-12-11",
+    "status": "verkocht o.v.b.",
+    "prijs": 275000
    }
   ]
  },
@@ -2114,6 +2124,11 @@
     "d": "2026-11-09",
     "status": "beschikbaar",
     "prijs": 350000
+   },
+   {
+    "d": "2026-12-11",
+    "status": "beschikbaar",
+    "prijs": 335000
    }
   ]
  },
@@ -2322,6 +2337,11 @@
    {
     "d": "2026-11-09",
     "status": "onder bod",
+    "prijs": 475000
+   },
+   {
+    "d": "2026-12-11",
+    "status": "verkocht o.v.b.",
     "prijs": 475000
    }
   ]
@@ -3271,6 +3291,45 @@
     "d": "2026-12-10",
     "status": "beschikbaar",
     "prijs": 340000
+   }
+  ]
+ },
+ "honselersdijkstraat-32-1": {
+  "adres": "Honselersdijkstraat 32-1",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-11",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-11",
+    "status": "beschikbaar",
+    "prijs": 525000
+   }
+  ]
+ },
+ "van-gentstraat-34-2-1055pg": {
+  "adres": "Van Gentstraat 34-2",
+  "corporatie": "Lieven de Key",
+  "eerstGezien": "2026-12-11",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-11",
+    "status": "beschikbaar",
+    "prijs": 395000
+   }
+  ]
+ },
+ "sg-baarsjesweg-190-b-amsterdam": {
+  "adres": "Baarsjesweg 190-B",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-11",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-11",
+    "status": "beschikbaar",
+    "prijs": 650000
    }
   ]
  }
