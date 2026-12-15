@@ -709,7 +709,7 @@
   "adres": "Wamelplein 132",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-15",
   "log": [
    {
     "d": "2026-11-09",
@@ -719,6 +719,11 @@
    {
     "d": "2026-11-10",
     "status": "verkocht o.v.b.",
+    "prijs": 265000
+   },
+   {
+    "d": "2026-12-15",
+    "status": "offline",
     "prijs": 265000
    }
   ]
@@ -890,7 +895,7 @@
   "adres": "Kerdijkhof 50",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-15",
   "log": [
    {
     "d": "2026-11-09",
@@ -900,6 +905,11 @@
    {
     "d": "2026-11-25",
     "status": "verkocht o.v.b.",
+    "prijs": 400000
+   },
+   {
+    "d": "2026-12-15",
+    "status": "offline",
     "prijs": 400000
    }
   ]
@@ -1908,11 +1918,16 @@
   "adres": "Schoorlstraat 112",
   "corporatie": "Eigen Haard",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-15",
   "log": [
    {
     "d": "2026-11-09",
     "status": "beschikbaar",
+    "prijs": 385000
+   },
+   {
+    "d": "2026-12-15",
+    "status": "offline",
     "prijs": 385000
    }
   ]
@@ -1921,11 +1936,16 @@
   "adres": "Schoorlstraat 19",
   "corporatie": "Eigen Haard",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-15",
   "log": [
    {
     "d": "2026-11-09",
     "status": "beschikbaar",
+    "prijs": 400000
+   },
+   {
+    "d": "2026-12-15",
+    "status": "offline",
     "prijs": 400000
    }
   ]
@@ -3380,6 +3400,19 @@
     "d": "2026-12-11",
     "status": "beschikbaar",
     "prijs": 650000
+   }
+  ]
+ },
+ "touwbaan-55": {
+  "adres": "Touwbaan 55",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-15",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-15",
+    "status": "beschikbaar",
+    "prijs": 525000
    }
   ]
  }
