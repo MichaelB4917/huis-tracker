@@ -773,7 +773,7 @@
   "adres": "Amerbos 73",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-16",
   "log": [
    {
     "d": "2026-11-09",
@@ -783,6 +783,11 @@
    {
     "d": "2026-11-19",
     "status": "verkocht o.v.b.",
+    "prijs": 385000
+   },
+   {
+    "d": "2026-12-16",
+    "status": "offline",
     "prijs": 385000
    }
   ]
@@ -3418,6 +3423,45 @@
     "d": "2026-12-15",
     "status": "beschikbaar",
     "prijs": 525000
+   }
+  ]
+ },
+ "albert-cuypstraat-198-2": {
+  "adres": "Albert Cuypstraat 198-2",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-16",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-16",
+    "status": "beschikbaar",
+    "prijs": 350000
+   }
+  ]
+ },
+ "johan-kernstraat-8": {
+  "adres": "Johan Kernstraat 8",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-16",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-16",
+    "status": "beschikbaar",
+    "prijs": 460000
+   }
+  ]
+ },
+ "eh-73765-amsterdam-zuidoost-boeninlaan-233": {
+  "adres": "Boeninlaan 233",
+  "corporatie": "Eigen Haard",
+  "eerstGezien": "2026-12-16",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-16",
+    "status": "beschikbaar",
+    "prijs": 359000
    }
   ]
  }
