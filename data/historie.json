@@ -44,11 +44,16 @@
   "adres": "Admiraliteitstraat 21",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-16",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 420000
+   },
+   {
+    "d": "2026-12-16",
+    "status": "offline",
     "prijs": 420000
    }
   ]
