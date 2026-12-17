@@ -521,6 +521,11 @@
     "d": "2026-11-09",
     "status": "beschikbaar",
     "prijs": 375000
+   },
+   {
+    "d": "2026-12-17",
+    "status": "beschikbaar",
+    "prijs": 325000
    }
   ]
  },
@@ -887,7 +892,7 @@
   "adres": "Kerdijkhof 100",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-17",
   "log": [
    {
     "d": "2026-11-09",
@@ -897,6 +902,11 @@
    {
     "d": "2026-11-17",
     "status": "verkocht o.v.b.",
+    "prijs": 310000
+   },
+   {
+    "d": "2026-12-17",
+    "status": "offline",
     "prijs": 310000
    }
   ]
@@ -1866,11 +1876,16 @@
   "adres": "Papendrechtstraat 27",
   "corporatie": "Eigen Haard",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-17",
   "log": [
    {
     "d": "2026-11-09",
     "status": "beschikbaar",
+    "prijs": 290000
+   },
+   {
+    "d": "2026-12-17",
+    "status": "offline",
     "prijs": 290000
    }
   ]
@@ -3062,6 +3077,11 @@
     "d": "2026-12-02",
     "status": "beschikbaar",
     "prijs": 350000
+   },
+   {
+    "d": "2026-12-17",
+    "status": "verkocht o.v.b.",
+    "prijs": 350000
    }
   ]
  },
@@ -3462,6 +3482,19 @@
     "d": "2026-12-16",
     "status": "beschikbaar",
     "prijs": 359000
+   }
+  ]
+ },
+ "eh-73203-amsterdam-noord-circusplein-32": {
+  "adres": "Circusplein 32",
+  "corporatie": "Eigen Haard",
+  "eerstGezien": "2026-12-17",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-17",
+    "status": "beschikbaar",
+    "prijs": 335000
    }
   ]
  }
