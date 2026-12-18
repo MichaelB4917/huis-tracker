@@ -263,11 +263,16 @@
   "adres": "Elisabeth Boddaertstraat 111",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-18",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 450000
+   },
+   {
+    "d": "2026-12-18",
+    "status": "offline",
     "prijs": 450000
    }
   ]
@@ -2101,6 +2106,11 @@
     "d": "2026-12-07",
     "status": "onder bod",
     "prijs": 375000
+   },
+   {
+    "d": "2026-12-18",
+    "status": "verkocht o.v.b.",
+    "prijs": 375000
    }
   ]
  },
@@ -2502,6 +2512,11 @@
    {
     "d": "2026-11-10",
     "status": "beschikbaar",
+    "prijs": 299000
+   },
+   {
+    "d": "2026-12-18",
+    "status": "verkocht o.v.b.",
     "prijs": 299000
    }
   ]
