@@ -3195,6 +3195,11 @@
     "d": "2026-12-04",
     "status": "beschikbaar",
     "prijs": 415000
+   },
+   {
+    "d": "2026-12-18",
+    "status": "verkocht o.v.b.",
+    "prijs": 415000
    }
   ]
  },
@@ -3551,6 +3556,32 @@
     "d": "2026-12-17",
     "status": "beschikbaar",
     "prijs": 490000
+   }
+  ]
+ },
+ "loggerhof-151": {
+  "adres": "Loggerhof 151",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-18",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-18",
+    "status": "beschikbaar",
+    "prijs": 450000
+   }
+  ]
+ },
+ "sg-piri-reisplein-35-amsterdam": {
+  "adres": "Piri Reisplein 35",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-18",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-18",
+    "status": "beschikbaar",
+    "prijs": 750000
    }
   ]
  }
