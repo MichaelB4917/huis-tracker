@@ -894,11 +894,16 @@
   "adres": "Jan Tooropstraat 116-3",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-19",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 415000
+   },
+   {
+    "d": "2026-12-19",
+    "status": "offline",
     "prijs": 415000
    }
   ]
@@ -953,7 +958,7 @@
   "adres": "Kleine Wittenburgerstraat 2-E",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-19",
   "log": [
    {
     "d": "2026-11-09",
@@ -963,6 +968,11 @@
    {
     "d": "2026-11-11",
     "status": "verkocht o.v.b.",
+    "prijs": 480000
+   },
+   {
+    "d": "2026-12-19",
+    "status": "offline",
     "prijs": 480000
    }
   ]
@@ -2535,6 +2545,11 @@
    {
     "d": "2026-12-07",
     "status": "onder bod",
+    "prijs": 350000
+   },
+   {
+    "d": "2026-12-19",
+    "status": "verkocht o.v.b.",
     "prijs": 350000
    }
   ]
