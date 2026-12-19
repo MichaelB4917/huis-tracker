@@ -3599,5 +3599,18 @@
     "prijs": 750000
    }
   ]
+ },
+ "sg-sanderijnstraat-34-3-amsterdam": {
+  "adres": "Sanderijnstraat 34-3",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-19",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-19",
+    "status": "beschikbaar",
+    "prijs": 400000
+   }
+  ]
  }
 }
