@@ -1202,7 +1202,7 @@
   "adres": "Wagenaarstraat 483",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-20",
   "log": [
    {
     "d": "2026-11-09",
@@ -1217,6 +1217,11 @@
    {
     "d": "2026-12-04",
     "status": "verkocht o.v.b.",
+    "prijs": 525000
+   },
+   {
+    "d": "2026-12-20",
+    "status": "offline",
     "prijs": 525000
    }
   ]
@@ -3266,6 +3271,11 @@
    {
     "d": "2026-12-06",
     "status": "beschikbaar",
+    "prijs": 270000
+   },
+   {
+    "d": "2026-12-20",
+    "status": "onder bod",
     "prijs": 270000
    }
   ]
