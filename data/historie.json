@@ -80,11 +80,16 @@
   "adres": "Baldwinstraat 27",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-22",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 325000
+   },
+   {
+    "d": "2026-12-22",
+    "status": "offline",
     "prijs": 325000
    }
   ]
@@ -93,11 +98,16 @@
   "adres": "Bart Poesiatstraat 102",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-22",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 320000
+   },
+   {
+    "d": "2026-12-22",
+    "status": "offline",
     "prijs": 320000
    }
   ]
@@ -245,7 +255,7 @@
   "adres": "Eerste Atjehstraat 9-A",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-22",
   "log": [
    {
     "d": "2026-11-09",
@@ -255,6 +265,11 @@
    {
     "d": "2026-11-12",
     "status": "verkocht o.v.b.",
+    "prijs": 450000
+   },
+   {
+    "d": "2026-12-22",
+    "status": "offline",
     "prijs": 450000
    }
   ]
@@ -605,7 +620,7 @@
   "adres": "Riouwstraat 87-C",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-22",
   "log": [
    {
     "d": "2026-11-09",
@@ -615,6 +630,11 @@
    {
     "d": "2026-11-11",
     "status": "verkocht o.v.b.",
+    "prijs": 410000
+   },
+   {
+    "d": "2026-12-22",
+    "status": "offline",
     "prijs": 410000
    }
   ]
@@ -2532,6 +2552,11 @@
    {
     "d": "2026-12-18",
     "status": "verkocht o.v.b.",
+    "prijs": 299000
+   },
+   {
+    "d": "2026-12-22",
+    "status": "beschikbaar",
     "prijs": 299000
    }
   ]
