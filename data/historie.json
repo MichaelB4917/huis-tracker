@@ -1384,11 +1384,16 @@
   "adres": "Eerste Constantijn Huygensstraat 54 F",
   "corporatie": "Stadgenoot",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-23",
   "log": [
    {
     "d": "2026-11-09",
     "status": "beschikbaar",
+    "prijs": 485000
+   },
+   {
+    "d": "2026-12-23",
+    "status": "offline",
     "prijs": 485000
    }
   ]
@@ -3097,6 +3102,11 @@
     "d": "2026-11-26",
     "status": "beschikbaar",
     "prijs": 250000
+   },
+   {
+    "d": "2026-12-23",
+    "status": "verkocht o.v.b.",
+    "prijs": 250000
    }
   ]
  },
@@ -3678,6 +3688,58 @@
     "d": "2026-12-22",
     "status": "beschikbaar",
     "prijs": 400000
+   }
+  ]
+ },
+ "stolwijkstraat-30-1": {
+  "adres": "Stolwijkstraat 30-1",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-23",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-23",
+    "status": "beschikbaar",
+    "prijs": 415000
+   }
+  ]
+ },
+ "sg-berthold-brechtstraat-801-amsterdam": {
+  "adres": "Berthold Brechtstraat 801",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-23",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-23",
+    "status": "beschikbaar",
+    "prijs": 285000
+   }
+  ]
+ },
+ "sg-brinkstraat-11-a-amsterdam": {
+  "adres": "Brinkstraat 11-A",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-23",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-23",
+    "status": "beschikbaar",
+    "prijs": 550000
+   }
+  ]
+ },
+ "sg-werengouw-123-amsterdam": {
+  "adres": "Werengouw 123",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2026-12-23",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-23",
+    "status": "beschikbaar",
+    "prijs": 325000
    }
   ]
  }
