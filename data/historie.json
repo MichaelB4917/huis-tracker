@@ -1954,11 +1954,16 @@
   "adres": "Peursumstraat 24",
   "corporatie": "Eigen Haard",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-24",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 325000
+   },
+   {
+    "d": "2026-12-24",
+    "status": "offline",
     "prijs": 325000
    }
   ]
@@ -3436,6 +3441,11 @@
     "d": "2026-12-07",
     "status": "beschikbaar",
     "prijs": 295000
+   },
+   {
+    "d": "2026-12-24",
+    "status": "onder bod",
+    "prijs": 295000
    }
   ]
  },
@@ -3740,6 +3750,19 @@
     "d": "2026-12-23",
     "status": "beschikbaar",
     "prijs": 325000
+   }
+  ]
+ },
+ "burgemeester-fockstraat-21-3": {
+  "adres": "Burgemeester Fockstraat 21-3",
+  "corporatie": "Alliantie",
+  "eerstGezien": "2026-12-24",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-24",
+    "status": "beschikbaar",
+    "prijs": 350000
    }
   ]
  }
