@@ -3503,6 +3503,11 @@
     "d": "2026-12-10",
     "status": "beschikbaar",
     "prijs": 525000
+   },
+   {
+    "d": "2026-12-24",
+    "status": "verkocht o.v.b.",
+    "prijs": 525000
    }
   ]
  },
@@ -3528,6 +3533,11 @@
    {
     "d": "2026-12-11",
     "status": "beschikbaar",
+    "prijs": 525000
+   },
+   {
+    "d": "2026-12-24",
+    "status": "verkocht o.v.b.",
     "prijs": 525000
    }
   ]
