@@ -388,7 +388,7 @@
   "adres": "Johan Huizingalaan 607-A",
   "corporatie": "Alliantie",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-28",
   "log": [
    {
     "d": "2026-11-09",
@@ -403,6 +403,11 @@
    {
     "d": "2026-12-14",
     "status": "verkocht o.v.b.",
+    "prijs": 500000
+   },
+   {
+    "d": "2026-12-28",
+    "status": "offline",
     "prijs": 500000
    }
   ]
@@ -3773,6 +3778,19 @@
     "d": "2026-12-24",
     "status": "beschikbaar",
     "prijs": 350000
+   }
+  ]
+ },
+ "amerbos-63-1025xz": {
+  "adres": "Amerbos 63",
+  "corporatie": "Lieven de Key",
+  "eerstGezien": "2026-12-28",
+  "offline": "",
+  "log": [
+   {
+    "d": "2026-12-28",
+    "status": "beschikbaar",
+    "prijs": 300000
    }
   ]
  }
