@@ -1066,6 +1066,11 @@
     "d": "2026-11-09",
     "status": "beschikbaar",
     "prijs": 500000
+   },
+   {
+    "d": "2026-12-29",
+    "status": "onder bod",
+    "prijs": 500000
    }
   ]
  },
@@ -2142,6 +2147,11 @@
    {
     "d": "2026-11-09",
     "status": "onder bod",
+    "prijs": 500000
+   },
+   {
+    "d": "2026-12-29",
+    "status": "verkocht o.v.b.",
     "prijs": 500000
    }
   ]
@@ -3262,6 +3272,11 @@
     "d": "2026-12-03",
     "status": "beschikbaar",
     "prijs": 320000
+   },
+   {
+    "d": "2026-12-29",
+    "status": "verkocht o.v.b.",
+    "prijs": 320000
    }
   ]
  },
@@ -3608,6 +3623,11 @@
    {
     "d": "2026-12-16",
     "status": "beschikbaar",
+    "prijs": 460000
+   },
+   {
+    "d": "2026-12-29",
+    "status": "verkocht o.v.b.",
     "prijs": 460000
    }
   ]
