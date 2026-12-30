@@ -1132,7 +1132,7 @@
   "adres": "Piet Mondriaanstraat 107-3",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-30",
   "log": [
    {
     "d": "2026-11-09",
@@ -1147,6 +1147,11 @@
    {
     "d": "2026-12-02",
     "status": "verkocht o.v.b.",
+    "prijs": 440000
+   },
+   {
+    "d": "2026-12-30",
+    "status": "offline",
     "prijs": 440000
    }
   ]
@@ -1283,11 +1288,16 @@
   "adres": "Wethouder Ramstraat 16",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2026-12-30",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 465000
+   },
+   {
+    "d": "2026-12-30",
+    "status": "offline",
     "prijs": 465000
    }
   ]
@@ -3568,6 +3578,11 @@
    {
     "d": "2026-12-24",
     "status": "verkocht o.v.b.",
+    "prijs": 525000
+   },
+   {
+    "d": "2026-12-30",
+    "status": "beschikbaar",
     "prijs": 525000
    }
   ]
