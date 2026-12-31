@@ -2144,11 +2144,16 @@
   "adres": "1e Kekerstraat 25",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-31",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 400000
+   },
+   {
+    "d": "2026-12-31",
+    "status": "offline",
     "prijs": 400000
    }
   ]
@@ -2198,11 +2203,16 @@
   "adres": "Bruins Slotstraat 20",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-31",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 350000
+   },
+   {
+    "d": "2026-12-31",
+    "status": "offline",
     "prijs": 350000
    }
   ]
@@ -2211,7 +2221,7 @@
   "adres": "De Wittenkade 130-1",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-31",
   "log": [
    {
     "d": "2026-11-09",
@@ -2222,6 +2232,11 @@
     "d": "2026-11-19",
     "status": "verkocht o.v.b.",
     "prijs": 425000
+   },
+   {
+    "d": "2026-12-31",
+    "status": "offline",
+    "prijs": 425000
    }
   ]
  },
@@ -2229,11 +2244,16 @@
   "adres": "Grubbehoeve 630",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-31",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 310000
+   },
+   {
+    "d": "2026-12-31",
+    "status": "offline",
     "prijs": 310000
    }
   ]
@@ -2353,7 +2373,7 @@
   "adres": "Kikkenstein 2326",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-31",
   "log": [
    {
     "d": "2026-11-09",
@@ -2373,6 +2393,11 @@
    {
     "d": "2026-12-07",
     "status": "verkocht o.v.b.",
+    "prijs": 290000
+   },
+   {
+    "d": "2026-12-31",
+    "status": "offline",
     "prijs": 290000
    }
   ]
@@ -2466,11 +2491,16 @@
   "adres": "Reitzstraat 7-C",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2026-12-31",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 550000
+   },
+   {
+    "d": "2026-12-31",
+    "status": "offline",
     "prijs": 550000
    }
   ]
@@ -3560,6 +3590,11 @@
    {
     "d": "2026-12-10",
     "status": "beschikbaar",
+    "prijs": 340000
+   },
+   {
+    "d": "2026-12-31",
+    "status": "onder bod",
     "prijs": 340000
    }
   ]
