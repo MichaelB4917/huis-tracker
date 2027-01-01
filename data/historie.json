@@ -846,11 +846,16 @@
   "adres": "Blasiusstraat 26-H",
   "corporatie": "Lieven de Key",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2027-01-01",
   "log": [
    {
     "d": "2026-11-09",
     "status": "onder bod",
+    "prijs": 500000
+   },
+   {
+    "d": "2027-01-01",
+    "status": "offline",
     "prijs": 500000
    }
   ]
@@ -1561,7 +1566,7 @@
   "adres": "Ruysdaelkade 263-C",
   "corporatie": "Stadgenoot",
   "eerstGezien": "2026-11-08",
-  "offline": "",
+  "offline": "2027-01-01",
   "log": [
    {
     "d": "2026-11-09",
@@ -1571,6 +1576,11 @@
    {
     "d": "2026-11-25",
     "status": "verkocht o.v.b.",
+    "prijs": 450000
+   },
+   {
+    "d": "2027-01-01",
+    "status": "offline",
     "prijs": 450000
    }
   ]
@@ -1834,11 +1844,16 @@
   "adres": "Hendrik de Bruynstraat 15-1",
   "corporatie": "Eigen Haard",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2027-01-01",
   "log": [
    {
     "d": "2026-11-09",
     "status": "verkocht o.v.b.",
+    "prijs": 375000
+   },
+   {
+    "d": "2027-01-01",
+    "status": "offline",
     "prijs": 375000
    }
   ]
@@ -2295,7 +2310,7 @@
   "adres": "Hembrugstraat 322",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2027-01-01",
   "log": [
    {
     "d": "2026-11-09",
@@ -2305,6 +2320,11 @@
    {
     "d": "2026-11-11",
     "status": "verkocht o.v.b.",
+    "prijs": 450000
+   },
+   {
+    "d": "2027-01-01",
+    "status": "offline",
     "prijs": 450000
    }
   ]
@@ -2357,7 +2377,7 @@
   "adres": "Isabella Richaardsstraat 118",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2027-01-01",
   "log": [
    {
     "d": "2026-11-09",
@@ -2367,6 +2387,11 @@
    {
     "d": "2026-12-07",
     "status": "verkocht o.v.b.",
+    "prijs": 350000
+   },
+   {
+    "d": "2027-01-01",
+    "status": "offline",
     "prijs": 350000
    }
   ]
@@ -2614,7 +2639,7 @@
   "adres": "Wethouder Serrurierstraat 42",
   "corporatie": "Rochdale",
   "eerstGezien": "2026-11-09",
-  "offline": "",
+  "offline": "2027-01-01",
   "log": [
    {
     "d": "2026-11-09",
@@ -2624,6 +2649,11 @@
    {
     "d": "2026-11-11",
     "status": "verkocht o.v.b.",
+    "prijs": 330000
+   },
+   {
+    "d": "2027-01-01",
+    "status": "offline",
     "prijs": 330000
    }
   ]
