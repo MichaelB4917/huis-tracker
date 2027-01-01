@@ -3993,5 +3993,31 @@
     "prijs": 490000
    }
   ]
+ },
+ "sg-populierenweg-31-a-amsterdam": {
+  "adres": "Populierenweg 31-A",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2027-01-01",
+  "offline": "",
+  "log": [
+   {
+    "d": "2027-01-01",
+    "status": "beschikbaar",
+    "prijs": 450000
+   }
+  ]
+ },
+ "sg-populierenweg-32-a-amsterdam": {
+  "adres": "Populierenweg 32-A",
+  "corporatie": "Stadgenoot",
+  "eerstGezien": "2027-01-01",
+  "offline": "",
+  "log": [
+   {
+    "d": "2027-01-01",
+    "status": "beschikbaar",
+    "prijs": 425000
+   }
+  ]
  }
 }
